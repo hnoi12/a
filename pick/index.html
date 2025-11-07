@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Game Pikachu</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Pikachu</h1>
+
+    <div class="controls">
+      <div>Điểm: <span id="score">0</span></div>
+      <div>Thời gian: <span id="timer">120</span>s</div>
+      <div class="buttons">
+        <button id="startBtn">Start</button>
+        <button id="restartBtn">Restart</button>
+      </div>
+    </div>
+
+    <div class="board-wrap">
+      <div class="board-container">
+        <table id="board" cellspacing="0" cellpadding="0"></table>
+        <svg id="path-svg"></svg>
+      </div>
+    </div>
+
+    <p class="help">Click vào hai ô giống nhau để ăn điểm. Chỉ ăn được nếu có thể nối bằng tối đa 3 đoạn.</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

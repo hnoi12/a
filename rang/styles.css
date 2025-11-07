@@ -1,0 +1,69 @@
+
+.container {
+  text-align: center;
+}
+
+h1 {
+  margin: 0 0 10px;
+  font-size: 20px;
+}
+
+.controls {
+  margin-bottom: 10px;
+}
+
+.stats {
+  font-size: 14px;
+}
+
+.buttons button {
+  padding: 5px 10px;
+  margin: 0 3px;
+  border: 1px solid #999;
+  background: #eee;
+  cursor: pointer;
+}
+
+.buttons button:hover {
+  background: #ddd;
+}
+
+.board-wrap {
+  background: #ddd;
+  padding: 5px;
+  display: inline-block;
+  margin-top: 10px;
+}
+
+#board {
+  border-collapse: collapse;
+}
+
+#board td {
+  width: 20px;
+  height: 20px;
+  border: 1px solid #bbb;
+  background: #fff;
+}
+
+#board td.snake {
+  background: #4caf50;
+}
+
+#board td.snake.head {
+  background: #2e7d32;
+}
+
+#board td.food {
+  background: #ff5722;
+}
+
+#board td.wall {
+  background: #555;
+}
+
+.help {
+  font-size: 13px;
+  color: #333;
+  margin-top: 8px;
+}

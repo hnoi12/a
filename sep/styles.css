@@ -1,0 +1,36 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    font-family: Arial, sans-serif;
+}
+
+table {
+    border-collapse: collapse;
+}
+
+td {
+    width: 30px;
+    height: 30px;
+    border: 1px solid black;
+}
+
+.block {
+    background-color: dodgerblue;
+}
+
+.nextBlock {
+    background-color: forestgreen;
+}
+
+#score {
+    font-size: 18px;
+    margin-top: 10px;
+}
+
+.help {
+    margin-top: 20px;
+    font-size: 14px;
+    color: #555;
+}
